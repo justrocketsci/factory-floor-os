@@ -1,0 +1,76 @@
+{
+  "id": "main-floor-1",
+  "name": "Main Factory Floor",
+  "gridDimensions": {
+    "rows": 10,
+    "cols": 12,
+    "cellSize": 60
+  },
+  "zones": [
+    {
+      "id": "zone-a",
+      "name": "Zone A - Manufacturing",
+      "gridPosition": {
+        "x": 0,
+        "y": 0,
+        "width": 4,
+        "height": 5
+      },
+      "capacity": 2000,
+      "type": "manufacturing",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "zone-b",
+      "name": "Zone B - Assembly",
+      "gridPosition": {
+        "x": 4,
+        "y": 0,
+        "width": 4,
+        "height": 5
+      },
+      "capacity": 1500,
+      "type": "assembly",
+      "color": "#10b981"
+    },
+    {
+      "id": "zone-c",
+      "name": "Zone C - Testing",
+      "gridPosition": {
+        "x": 8,
+        "y": 0,
+        "width": 4,
+        "height": 5
+      },
+      "capacity": 1200,
+      "type": "testing",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "zone-d",
+      "name": "Zone D - Storage",
+      "gridPosition": {
+        "x": 0,
+        "y": 5,
+        "width": 6,
+        "height": 5
+      },
+      "capacity": 2500,
+      "type": "storage",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "zone-e",
+      "name": "Zone E - Assembly",
+      "gridPosition": {
+        "x": 6,
+        "y": 5,
+        "width": 6,
+        "height": 5
+      },
+      "capacity": 1800,
+      "type": "assembly",
+      "color": "#06b6d4"
+    }
+  ]
+}

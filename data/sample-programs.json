@@ -1,0 +1,167 @@
+[
+  {
+    "id": "sat1-manuf",
+    "name": "Satellite Alpha - Manufacturing",
+    "startMonth": "2026-01-01",
+    "endMonth": "2026-03-31",
+    "zoneId": "zone-a",
+    "footprintSize": 800,
+    "status": "active",
+    "description": "Primary structure fabrication",
+    "color": "#ef4444"
+  },
+  {
+    "id": "sat1-assembly",
+    "name": "Satellite Alpha - Integration",
+    "startMonth": "2026-04-01",
+    "endMonth": "2026-06-30",
+    "zoneId": "zone-b",
+    "footprintSize": 800,
+    "status": "active",
+    "description": "Component integration and assembly",
+    "color": "#ef4444"
+  },
+  {
+    "id": "sat1-testing",
+    "name": "Satellite Alpha - Testing",
+    "startMonth": "2026-07-01",
+    "endMonth": "2026-08-31",
+    "zoneId": "zone-c",
+    "footprintSize": 800,
+    "status": "active",
+    "description": "Environmental and functional testing",
+    "color": "#ef4444"
+  },
+  {
+    "id": "sat1-storage",
+    "name": "Satellite Alpha - Ready for Launch",
+    "startMonth": "2026-09-01",
+    "endMonth": "2026-10-31",
+    "zoneId": "zone-d",
+    "footprintSize": 800,
+    "status": "active",
+    "description": "Pre-launch storage",
+    "color": "#ef4444"
+  },
+  {
+    "id": "prop1-manuf",
+    "name": "Propulsion Beta - Manufacturing",
+    "startMonth": "2026-02-01",
+    "endMonth": "2026-04-30",
+    "zoneId": "zone-a",
+    "footprintSize": 1000,
+    "status": "active",
+    "description": "Engine fabrication and machining",
+    "color": "#f97316"
+  },
+  {
+    "id": "prop1-assembly",
+    "name": "Propulsion Beta - Assembly",
+    "startMonth": "2026-05-01",
+    "endMonth": "2026-07-31",
+    "zoneId": "zone-e",
+    "footprintSize": 1000,
+    "status": "active",
+    "description": "Engine assembly and integration",
+    "color": "#f97316"
+  },
+  {
+    "id": "prop1-testing",
+    "name": "Propulsion Beta - Hot Fire Testing",
+    "startMonth": "2026-08-01",
+    "endMonth": "2026-09-30",
+    "zoneId": "zone-c",
+    "footprintSize": 1000,
+    "status": "active",
+    "description": "Engine testing and validation",
+    "color": "#f97316"
+  },
+  {
+    "id": "rocket1-manuf",
+    "name": "Rocket Charlie - Fuselage Fab",
+    "startMonth": "2026-03-01",
+    "endMonth": "2026-05-31",
+    "zoneId": "zone-a",
+    "footprintSize": 1200,
+    "status": "active",
+    "description": "Fuselage and body manufacturing",
+    "color": "#3b82f6"
+  },
+  {
+    "id": "rocket1-assembly",
+    "name": "Rocket Charlie - Final Assembly",
+    "startMonth": "2026-06-01",
+    "endMonth": "2026-08-31",
+    "zoneId": "zone-e",
+    "footprintSize": 1200,
+    "status": "active",
+    "description": "Complete vehicle integration",
+    "color": "#3b82f6"
+  },
+  {
+    "id": "rocket1-testing",
+    "name": "Rocket Charlie - System Testing",
+    "startMonth": "2026-09-01",
+    "endMonth": "2026-11-30",
+    "zoneId": "zone-c",
+    "footprintSize": 1200,
+    "status": "active",
+    "description": "Full system checkout",
+    "color": "#3b82f6"
+  },
+  {
+    "id": "sat2-manuf",
+    "name": "Satellite Delta - Manufacturing",
+    "startMonth": "2026-04-01",
+    "endMonth": "2026-06-30",
+    "zoneId": "zone-a",
+    "footprintSize": 900,
+    "status": "planned",
+    "description": "Primary structure fabrication",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "sat2-assembly",
+    "name": "Satellite Delta - Integration",
+    "startMonth": "2026-07-01",
+    "endMonth": "2026-09-30",
+    "zoneId": "zone-b",
+    "footprintSize": 900,
+    "status": "planned",
+    "description": "Component integration",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "sat2-testing",
+    "name": "Satellite Delta - Testing",
+    "startMonth": "2026-10-01",
+    "endMonth": "2026-11-30",
+    "zoneId": "zone-c",
+    "footprintSize": 900,
+    "status": "planned",
+    "description": "Environmental testing",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "sat2-storage",
+    "name": "Satellite Delta - Ready for Launch",
+    "startMonth": "2026-12-01",
+    "endMonth": "2027-01-31",
+    "zoneId": "zone-d",
+    "footprintSize": 900,
+    "status": "planned",
+    "description": "Pre-launch storage",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "storage-racks",
+    "name": "Component Storage System",
+    "startMonth": "2026-01-01",
+    "endMonth": "2027-12-31",
+    "zoneId": "zone-d",
+    "footprintSize": 1500,
+    "status": "active",
+    "description": "Permanent storage infrastructure",
+    "color": "#64748b"
+  }
+]
